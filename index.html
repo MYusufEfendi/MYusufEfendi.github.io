@@ -1,391 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YusufSpace — Muhammad Yusuf Efendi | Flutter Developer</title>
-  <meta name="description" content="YusufSpace — 9 aplikasi & produk Flutter production: logistik realtime, fintech, health, news + indie apps. Live di Play Store & App Store, terverifikasi." />
-  <link rel="canonical" href="https://yusufspace.my.id/" />
-  <meta property="og:title" content="YusufSpace — Flutter Developer" />
-  <meta property="og:description" content="9 aplikasi & produk Flutter production — live di Play Store & App Store, terverifikasi." />
-  <meta property="og:url" content="https://yusufspace.my.id/" />
-  <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2300E5A0'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='monospace' font-weight='bold' fill='%2305090F'>Y</text></svg>" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Yusuf Efendi | Flutter Developer</title>
+  <meta name="description" content="Muhammad Yusuf Efendi, Flutter Developer di Gresik, Indonesia. Aplikasi Android dan iOS untuk bisnis, serta produk mandiri Langit Biru Dev.">
+  <link rel="canonical" href="https://yusufspace.my.id/">
+  <meta property="og:title" content="Muhammad Yusuf Efendi | Flutter Developer">
+  <meta property="og:description" content="Mobile development in Gresik, Indonesia. Selected work at AGROS and independent apps by Langit Biru Dev.">
+  <meta property="og:url" content="https://yusufspace.my.id/">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-<body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow glow-a" aria-hidden="true"></div>
-  <div class="bg-glow glow-b" aria-hidden="true"></div>
-
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-prompt">~/</span>yusufspace.my.id<span class="brand-cursor">_</span>
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#projects" data-nav>./projects</a>
-        <a href="#indie" data-nav>./indie-apps</a>
-        <a href="#skills" data-nav>./skills</a>
-        <a href="#about" data-nav>./about</a>
-        <a href="#contact" data-nav>./contact</a>
-      </nav>
-      <div class="nav-right">
-        <div class="lang-toggle mono" id="langToggle" role="group" aria-label="Language">
-          <button class="active" data-lang="id">ID</button>
-          <button data-lang="en">EN</button>
-        </div>
-        <span class="status-pill"><span class="dot"></span><span data-i18n="status">siap kerja</span></span>
-        <a class="btn btn-small" href="#contact" data-i18n="hire">Rekrut Saya</a>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+<body id="top">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header>
+    <a class="brand" href="#top">Yusuf Efendi<span>.</span></a>
+    <nav>
+      <a href="#projects" data-en="Work">Proyek</a>
+      <a href="#indie" data-en="Products">Produk</a>
+      <a href="#about" data-en="About">Profil</a>
+      <a href="#contact" data-en="Contact">Kontak</a>
+    </nav>
+    <div class="languages">
+      <button lang="id" aria-label="Bahasa Indonesia" aria-pressed="true">ID</button>
+      <button lang="en" aria-label="English" aria-pressed="false">EN</button>
     </div>
   </header>
-
-  <main id="top">
-    <!-- ============ HERO ============ -->
-    <section class="hero container">
-      <div class="hero-left">
-        <p class="mono breadcrumb reveal"><span class="c-green">$</span> whoami --flutter-dev</p>
-        <h1 class="reveal">Muhammad<br />Yusuf <span class="grad">Efendi</span></h1>
-        <p class="mono role-line reveal"><span class="c-dim">></span> <span id="typing"></span><span class="caret">▊</span></p>
-        <p class="hero-desc reveal" data-i18n="hero_desc">
-          Saya membangun aplikasi Flutter yang <strong>dipakai harian di dunia nyata</strong> —
-          dari operasi logistik realtime hingga layanan publik. Fokus saya: kode bersih,
-          arsitektur scalable, dan rilis yang lolos kurasi Play Store &amp; App Store.
-        </p>
-        <div class="hero-cta reveal">
-          <a href="#projects" class="btn btn-primary" data-i18n="cta_projects">Lihat Projects ↓</a>
-          <a href="CV-Muhammad-Yusuf-Efendi.pdf" class="btn btn-ghost" download>↓ Download CV</a>
-          <a href="mailto:yusufefendi.dev@gmail.com" class="btn btn-ghost">$ copy email</a>
-        </div>
-        <div class="hero-stats reveal">
-          <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">apps & products</span></div>
-          <div class="stat"><span class="stat-num">2×</span><span class="stat-label">play store + app store</span></div>
-          <div class="stat"><span class="stat-num">5+</span><span class="stat-label" data-i18n="stat3">tahun flutter*</span></div>
-        </div>
-        <p class="mono micro-note" data-i18n="micronote">* semua klaim terverifikasi — klik store badge di tiap project</p>
-      </div>
-
-      <div class="hero-right reveal">
-        <div class="terminal">
-          <div class="term-bar">
-            <span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span>
-            <span class="term-title">yusuf@yusufspace.my.id: ~/portfolio</span>
-          </div>
-          <div class="term-body mono" id="termBody">
-            <div><span class="c-green">➜</span> <span class="c-dim">~</span> flutter --version</div>
-            <div class="c-dim">Flutter 3.x • Dart 3.x • channel stable</div>
-            <div><span class="c-green">➜</span> <span class="c-dim">~</span> cat dev_profile.json</div>
-            <div class="json-line"><span class="c-purple">"name"</span>: <span class="c-yellow">"Muhammad Yusuf Efendi"</span>,</div>
-            <div class="json-line"><span class="c-purple">"role"</span>: <span class="c-yellow">"Flutter Developer"</span>,</div>
-            <div class="json-line"><span class="c-purple">"stack"</span>: [<span class="c-yellow">"Flutter"</span>, <span class="c-yellow">"GetX"</span>, <span class="c-yellow">"Firebase"</span>, <span class="c-yellow">"Maps"</span>],</div>
-            <div class="json-line"><span class="c-purple">"arch"</span>: <span class="c-yellow">"Clean / MVVM / MVC"</span>,</div>
-            <div class="json-line"><span class="c-purple">"status"</span>: <span class="c-green">"open_to_work: true"</span></div>
-            <div><span class="c-green">➜</span> <span class="c-dim">~</span> <span id="termTyping"></span><span class="caret">▊</span></div>
-          </div>
-        </div>
-        <div class="hero-badges mono">
-          <span>dart</span><span>flutter</span><span>getx</span><span>firebase</span><span>rest api</span>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="section-index"><b>01</b> Mobile Engineer / Flutter Developer</p>
+        <h1><span data-en="Hi, I’m">Halo, saya</span><br><em>Yusuf Efendi.</em></h1>
+        <p data-en="I build Android and iOS apps. At AGROS, I worked on the apps that connect shippers and drivers. I also publish my own tools under Langit Biru Dev.">Saya mengembangkan aplikasi Android dan iOS. Di AGROS, saya ikut membangun aplikasi yang menghubungkan pengirim barang dan pengemudi. Saya juga merilis aplikasi sendiri lewat Langit Biru Dev.</p>
+        <div class="links">
+          <a class="primary" href="#contact" data-en="Get in touch">Hubungi saya</a>
+          <a href="CV-Muhammad-Yusuf-Efendi.pdf" download data-en="Download CV">Unduh CV</a>
         </div>
       </div>
+      <figure class="hero-portrait"><img src="yusuf-profile.jpg" alt="Muhammad Yusuf Efendi" width="820" height="900" fetchpriority="high"><figcaption>Muhammad Yusuf Efendi <small>Gresik, Indonesia</small></figcaption></figure>
+      <div class="facts"><span data-en="5+ years in mobile development">5+ tahun di pengembangan mobile</span><span>Android &amp; iOS</span><span data-en="Open to remote work">Terbuka untuk kerja jarak jauh</span></div>
     </section>
-
-    <!-- ============ MARQUEE ============ -->
-    <div class="marquee mono" aria-hidden="true">
-      <div class="marquee-track">
-        <span>FLUTTER • GETX • CLEAN ARCHITECTURE • FIREBASE • GOOGLE MAPS • FCM • CRASHLYTICS • FIGMA → CODE • REST API •&nbsp;</span>
-        <span>FLUTTER • GETX • CLEAN ARCHITECTURE • FIREBASE • GOOGLE MAPS • FCM • CRASHLYTICS • FIGMA → CODE • REST API •&nbsp;</span>
-      </div>
-    </div>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="container section" id="projects">
-      <p class="mono sec-tag reveal"><span class="c-green">$</span> ls ./projects --shipped</p>
-      <div class="sec-head">
-        <h2 class="reveal">Selected <span class="grad">Work</span></h2>
-        <p class="sec-sub reveal" data-i18n="sec_projects_sub">5 aplikasi production untuk perusahaan &amp; institusi — live di store, dipakai operasional harian. Klik store badge untuk verifikasi langsung.</p>
-      </div>
-      <div class="filters mono reveal" id="filters">
-        <button class="chip active" data-filter="all">all</button>
-        <button class="chip" data-filter="logistics">logistics</button>
-        <button class="chip" data-filter="fintech">fintech</button>
-        <button class="chip" data-filter="health">health</button>
-        <button class="chip" data-filter="news">news</button>
-      </div>
-
-      <div class="proj-grid" id="projGrid">
-        <!-- AGROS Partner -->
-        <article class="card reveal" data-cat="logistics">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">agros_partner.dart</span></div>
-          <div class="card-img"><img src="AGROS_Partner.png" alt="AGROS Partner app" loading="lazy" /></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-green">● logistics</span><span class="c-dim">driver + transporter</span></div>
-            <h3>AGROS Partner</h3>
-            <p data-i18n="d_partner">Tulang punggung operasional logistik: pantau armada driver secara realtime di Google Maps, terima perintah instan via notifikasi FCM, dan kelola dokumen langsung dari aplikasi.</p>
-            <ul class="feat">
-              <li>Live driver tracking (Google Maps)</li>
-              <li>FCM custom icon &amp; sound</li>
-              <li>Crashlytics + file download</li>
-              <li>GetX + Clean Architecture</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.agros.logistic&hl=in&gl=US" target="_blank" rel="noopener">▶ Play Store</a>
-              <a class="store-btn alt" href="https://apps.apple.com/id/app/agros-partner/id6474294191?l=id" target="_blank" rel="noopener">◆ App Store</a>
-            </div>
+    <section id="projects">
+      <h2><b>02</b> <span data-en="Selected work">Proyek pilihan</span></h2>
+      <article class="feature-case">
+        <p class="label" data-en="Team project / Logistics">Proyek tim / Logistik</p>
+        <h3 data-en="AGROS: two sides of a delivery">AGROS: dua sisi pengiriman barang</h3>
+        <p data-en="Shippers need to assign a load. Transporters need to know where the driver is. I worked on both sides of that process at PT Antar Global Prospero.">Pengirim perlu menentukan siapa yang mengangkut barang. Pengelola armada perlu tahu posisi pengemudi. Di PT Antar Global Prospero, saya ikut mengembangkan aplikasi untuk kedua sisi proses ini.</p>
+        <div class="pair">
+          <div>
+            <img src="AGROS_Shipper.png" width="1304" height="559" alt="AGROS Shipper">
+            <h4>AGROS Shipper</h4>
+            <p data-en="I built the Flutter app for Android and iOS. Shippers can create a cargo order, choose a transporter and assign a driver.">Saya mengembangkan aplikasi Android dan iOS dengan Flutter. Pengirim bisa membuat pesanan, memilih perusahaan angkutan, lalu menugaskan pengemudi.</p>
+            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.agros.shipper.agrosShipper">Google Play</a><a href="https://apps.apple.com/id/app/agros/id1603364371">App Store</a></div>
           </div>
+          <div>
+            <img src="AGROS_Partner.png" width="1304" height="525" alt="AGROS Partner">
+            <h4>AGROS Partner</h4>
+            <p data-en="I maintained the Android driver app and fixed bugs in Kotlin. Partner lets transporters follow drivers on Google Maps and sends assignment notifications via Firebase.">Saya merawat aplikasi Android untuk pengemudi dan memperbaiki bug dengan Kotlin. Di Partner, pengelola armada bisa melihat posisi pengemudi di Google Maps. Notifikasi tugas dikirim lewat Firebase.</p>
+            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.agros.logistic">Google Play</a><a href="https://apps.apple.com/id/app/agros-partner/id6474294191">App Store</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="split">
+        <img src="Tasio.png" alt="TASIO" width="1833" height="916" loading="lazy">
+        <div>
+          <h3>TASIO</h3>
+          <p data-en="I worked on a school savings app that uses Firestore to keep records up to date. Staff can filter transactions by date and download a report for the period they need.">Saya ikut mengembangkan aplikasi tabungan sekolah dengan Firestore. Petugas bisa melihat catatan terbaru, menyaring transaksi berdasarkan tanggal, lalu mengunduh rekap untuk periode yang dibutuhkan.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.tasio.app">Google Play</a>
+        </div>
+      </article>
+      <div class="pair">
+        <article>
+          <h3>Heyvva Health</h3>
+          <p data-en="A pregnancy companion with health articles, a daily mood tracker and sign-in with Google or Apple.">Aplikasi pendamping kehamilan dengan artikel kesehatan, catatan suasana hati harian, serta akses lewat akun Google atau Apple.</p>
+          <details><summary data-en="View screens · Private build">Lihat tampilan · Versi privat</summary><img src="Heyva.png" alt="Heyvva Health" width="1815" height="770" loading="lazy"></details>
         </article>
-
-        <!-- AGROS Shipper -->
-        <article class="card reveal" data-cat="logistics">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">agros_shipper.dart</span></div>
-          <div class="card-img"><img src="AGROS_Shipper.png" alt="AGROS Shipper app" loading="lazy" /></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-green">● logistics</span><span class="c-dim">cargo orders</span></div>
-            <h3>AGROS Shipper</h3>
-            <p data-i18n="d_shipper">Sisi pengirim dalam satu ekosistem logistik: buat order cargo dalam hitungan detik, tugaskan ke transporter &amp; driver terbaik, dan pantau statusnya sampai tuntas.</p>
-            <ul class="feat">
-              <li>Order creation &amp; management</li>
-              <li>FCM custom icon &amp; sound</li>
-              <li>Crashlytics + file download</li>
-              <li>GetX + Clean Architecture</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.agros.shipper.agrosShipper" target="_blank" rel="noopener">▶ Play Store</a>
-              <a class="store-btn alt" href="https://apps.apple.com/id/app/agros/id1603364371?l=id" target="_blank" rel="noopener">◆ App Store</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- TASIO -->
-        <article class="card reveal" data-cat="fintech">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">tasio.dart</span></div>
-          <div class="card-img"><img src="Tasio.png" alt="TASIO savings app" loading="lazy" /></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-yellow">● fintech</span><span class="c-dim">savings for schools</span></div>
-            <h3>TASIO</h3>
-            <p data-i18n="d_tasio">Mengubah pencatatan tabungan manual jadi sistem digital realtime untuk pelajar &amp; institusi — lengkap dengan rekap unduhan, peringkat, grafik, dan filter tanggal yang bikin laporan transparan.</p>
-            <ul class="feat">
-              <li>Realtime savings (Firestore + Auth)</li>
-              <li>Recap download + date filter</li>
-              <li>Ranking &amp; charts</li>
-              <li>AdMob monetization</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.tasio.app&hl=en-ID" target="_blank" rel="noopener">▶ Play Store</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Heyvva -->
-        <article class="card reveal" data-cat="health">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">heyvva_health.dart</span></div>
-          <div class="card-img"><img src="Heyva.png" alt="Heyvva Health app" loading="lazy" /></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-purple">● health</span><span class="c-dim">pregnancy companion</span></div>
-            <h3>Heyvva Health</h3>
-            <p data-i18n="d_heyvva">Pendamping digital ibu hamil: artikel kesehatan terkurasi sebelum, selama, dan setelah kehamilan — plus mood tracker harian dan login sekali sentuh via Google &amp; Apple.</p>
-            <ul class="feat">
-              <li>News &amp; article listing</li>
-              <li>Google + Apple sign-in</li>
-              <li>Mood tracker</li>
-              <li>API integration, Figma-based UI</li>
-            </ul>
-            <div class="card-links">
-              <span class="store-btn disabled mono">private build</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Antara -->
-        <article class="card reveal" data-cat="news">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">antara_news.dart</span></div>
-          <div class="card-img"><img src="Antara.png" alt="Antara News app" loading="lazy" /></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-blue">● news</span><span class="c-dim">realtime portal</span></div>
-            <h3>Antara News</h3>
-            <p data-i18n="d_antara">Portal berita realtime dengan feed API dinamis — memuat artikel dengan cepat, tampil pixel-perfect dari desain Figma, dan mudah dirawat berkat MVVM + GetX.</p>
-            <ul class="feat">
-              <li>Dynamic API news feed</li>
-              <li>MVVM + GetX</li>
-              <li>Figma → pixel-perfect UI</li>
-            </ul>
-            <div class="card-links">
-              <span class="store-btn disabled mono">private build</span>
-            </div>
-          </div>
+        <article>
+          <h3>Antara News</h3>
+          <p data-en="A mobile news reader built from Figma designs. The feed pulls articles from an API and uses GetX to manage state.">Aplikasi pembaca berita dari desain Figma. Daftar artikel diperbarui melalui API dengan GetX untuk mengelola status tampilan.</p>
+          <details><summary data-en="View screens · Private build">Lihat tampilan · Versi privat</summary><img src="Antara.png" alt="Antara News" width="1411" height="999" loading="lazy"></details>
         </article>
       </div>
     </section>
-
-    <!-- ============ INDIE APPS / LANGIT BIRU DEV ============ -->
-    <section class="container section" id="indie">
-      <p class="mono sec-tag reveal"><span class="c-green">$</span> ls ./indie-apps --langit-biru-dev</p>
-      <div class="sec-head">
-        <h2 class="reveal">Indie <span class="grad">Apps</span></h2>
-        <p class="sec-sub reveal" data-i18n="sec_indie_sub">Produk mandiri di bawah label <strong>Langit Biru Dev</strong> — saya bangun, publikasikan, dan monetisasi sendiri. Semuanya live dan terverifikasi di Play Store.</p>
-      </div>
-
-      <div class="proj-grid indie-grid">
-        <!-- Server Ujian CBT -->
-        <article class="card reveal">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">server_ujian_cbt.dart</span></div>
-          <div class="card-img indie-img"><img src="langitbiru-serverujian.png" alt="Server Ujian Online CBT Lokal icon" loading="lazy" /><span class="price-badge mono">Rp 199.000</span></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-yellow">● education</span><span class="c-dim">paid · offline LAN</span></div>
-            <h3>Server Ujian Online-CBT Lokal</h3>
-            <p data-i18n="d_ujian">Ubah satu HP jadi server ujian digital: peserta join via browser di WiFi/LAN yang sama — tanpa server cloud, tanpa biaya langganan. Ideal untuk sekolah, bimbel, dan lab komputer.</p>
-            <ul class="feat">
-              <li data-i18n="u_f1">Soal PG + import bank soal Excel</li>
-              <li data-i18n="u_f2">Nilai otomatis → export Excel</li>
-              <li data-i18n="u_f3">Lobby + approval peserta manual</li>
-              <li data-i18n="u_f4">Deteksi pelanggaran + auto-lock</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.langitbiru.serverujian" target="_blank" rel="noopener">▶ Play Store</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- GPS Camera -->
-        <article class="card reveal">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">gps_camera.dart</span></div>
-          <div class="card-img indie-img"><img src="langitbiru-gpscamera.png" alt="LangitBiru GPS Camera icon" loading="lazy" /><span class="price-badge mono free">free</span></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-green">● productivity</span><span class="c-dim">privacy-first</span></div>
-            <h3>LangitBiru GPS Camera</h3>
-            <p data-i18n="d_gps">Dokumentasi lapangan anti-repot: setiap foto otomatis tertanam koordinat GPS di EXIF — tersimpan 100% lokal, tanpa iklan, tanpa upload. Bukti lokasi yang selalu siap dibagikan.</p>
-            <ul class="feat">
-              <li data-i18n="g_f1">GPS otomatis → tertanam di EXIF</li>
-              <li data-i18n="g_f2">Kontrol pro: resolusi / fokus / flash</li>
-              <li data-i18n="g_f3">Galeri + koordinat + share instan</li>
-              <li data-i18n="g_f4">Bilingual ID / EN</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.langitbiru.gps_camera" target="_blank" rel="noopener">▶ Play Store</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Hitung Kembalian -->
-        <article class="card reveal">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">hitung_kembalian.dart</span></div>
-          <div class="card-img indie-img"><img src="langitbiru-kembalian.png" alt="Langit Biru Hitung Kembalian icon" loading="lazy" /><span class="price-badge mono free">free</span></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-purple">● lifestyle</span><span class="c-dim">kasir / UMKM</span></div>
-            <h3>Langit Biru Hitung Kembalian</h3>
-            <p data-i18n="d_kembalian">Kasir anti-salah-hitung: ketik total &amp; bayar, kembalian plus rincian pecahan optimal langsung tampil. Ringan, dwibahasa, nyaman dipakai seharian dengan dark/light theme.</p>
-            <ul class="feat">
-              <li data-i18n="k_f1">Kembalian instan Rupiah</li>
-              <li data-i18n="k_f2">Breakdown pecahan optimal</li>
-              <li data-i18n="k_f3">Dark / light theme</li>
-              <li data-i18n="k_f4">Multi-language</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.langitbiru.hitungkembalian" target="_blank" rel="noopener">▶ Play Store</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Antrian Loket (Shopee digital product) -->
-        <article class="card reveal">
-          <div class="card-bar"><span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span><span class="card-tab mono">antrian_loket.dart</span></div>
-          <div class="card-img indie-img"><div class="q-display mono" aria-hidden="true"><span class="q-num">A-012</span><span class="q-loket">LOKET 3</span></div></div>
-          <div class="card-body">
-            <div class="mono card-meta"><span class="c-blue">● services</span><span class="c-dim">digital product</span></div>
-            <h3>Aplikasi Antrian Loket Lokal</h3>
-            <p data-i18n="d_antrian">Ruang tunggu tanpa drama: satu aplikasi mengatur banyak loket sekaligus — ambil nomor, panggil, lewati, panggil ulang — tampil otomatis di Smart TV. Tanpa internet, tanpa langganan bulanan.</p>
-            <ul class="feat">
-              <li data-i18n="a_f1">Multi loket + display TV</li>
-              <li data-i18n="a_f2">Ambil / panggil / skip / recall</li>
-              <li data-i18n="a_f3">Prefix &amp; digit custom + bell</li>
-              <li data-i18n="a_f4">Operator + display via browser</li>
-            </ul>
-            <div class="card-links">
-              <a class="store-btn shopee" href="https://shopee.co.id/product/30458056/41181487367/" target="_blank" rel="noopener">S Shopee</a>
-            </div>
-          </div>
-        </article>
-      </div>
-      <p class="mono micro-note reveal" style="margin-top:16px" data-i18n="indie_verify">verifikasi: <a class="c-green" href="https://play.google.com/store/apps/developer?id=Langit+Biru+Dev" target="_blank" rel="noopener">play.google.com/store/apps/developer?id=Langit+Biru+Dev →</a></p>
+    <section id="indie">
+      <h2><b>03</b> Langit Biru Dev</h2>
+      <p class="label" data-en="Independent products">Produk mandiri</p>
+      <p data-en="I design, build and publish these tools independently. Several of them work entirely offline.">Aplikasi ini saya rancang, bangun, dan terbitkan sendiri. Beberapa di antaranya bisa dipakai sepenuhnya tanpa internet.</p>
+      <article class="product">
+        <img src="langitbiru-serverujian.png" width="56" height="56" alt="" loading="lazy">
+        <div><h3>Server Ujian Online-CBT Lokal</h3><p data-en="A teacher’s phone hosts the exam. Students join from a browser on the same local network.">Ponsel guru menjadi server ujian. Siswa membuka soal di browser lewat jaringan lokal yang sama.</p></div>
+        <a href="https://play.google.com/store/apps/details?id=com.langitbiru.serverujian">Google Play</a>
+      </article>
+      <article class="product">
+        <img src="langitbiru-gpscamera.png" width="56" height="56" alt="" loading="lazy">
+        <div><h3>LangitBiru GPS Camera</h3><p data-en="Field teams can save GPS coordinates in each photo’s metadata and browse their photos locally.">Tim lapangan bisa menyimpan koordinat GPS di metadata foto dan melihatnya di galeri lokal.</p></div>
+        <a href="https://play.google.com/store/apps/details?id=com.langitbiru.gps_camera">Google Play</a>
+      </article>
+      <article class="product">
+        <img src="langitbiru-kembalian.png" width="56" height="56" alt="" loading="lazy">
+        <div><h3>Langit Biru Hitung Kembalian</h3><p data-en="A calculator that shows cashiers which rupiah notes and coins to return.">Kasir bisa menghitung kembalian beserta rincian pecahan rupiah yang perlu diberikan.</p></div>
+        <a href="https://play.google.com/store/apps/details?id=com.langitbiru.hitungkembalian">Google Play</a>
+      </article>
+      <article class="product">
+        <img src="langitbiru-kalkulatordiskon.png" width="56" height="56" alt="" loading="lazy">
+        <div><h3>Kalkulator Diskon &amp; Cicilan</h3><p data-en="An offline calculator for stacked discounts, VAT, and credit installments, with no ads and no personal data collected.">Kalkulator diskon bertingkat, PPN, dan simulasi cicilan yang bekerja offline, tanpa iklan dan tanpa mengumpulkan data pribadi.</p></div>
+        <a href="https://play.google.com/store/apps/details?id=com.langitbiru.kalkulatordiskon">Google Play</a>
+      </article>
+      <article class="product">
+        <img src="langitbiru-videoserver.png" width="56" height="56" alt="" loading="lazy">
+        <div><h3>Local Video Server</h3><p data-en="Turns an Android phone into a DLNA/UPnP video server on the home Wi-Fi, so a smart TV or browser can play its videos without internet.">Mengubah ponsel Android menjadi server video DLNA/UPnP di Wi-Fi rumah, sehingga TV pintar atau browser bisa memutar videonya tanpa internet.</p></div>
+        <a href="https://play.google.com/store/apps/details?id=com.langitbiru.local_video_server">Google Play</a>
+      </article>
+      <article class="product">
+        <div><h3>Aplikasi Antrian Loket Lokal</h3><p data-en="Staff at multiple counters call queue numbers from a browser. The waiting room TV shows whose turn it is.">Petugas di beberapa loket memanggil nomor antrean lewat browser. Nomor giliran tampil di TV ruang tunggu.</p></div>
+        <a href="https://shopee.co.id/product/30458056/41181487367/">Shopee</a>
+      </article>
+      <a href="https://play.google.com/store/apps/developer?id=Langit+Biru+Dev" data-en="Langit Biru Dev on Google Play">Langit Biru Dev di Google Play</a>
     </section>
-
-    <!-- ============ SKILLS / ABOUT ============ -->
-    <section class="container section" id="skills">
-      <p class="mono sec-tag reveal"><span class="c-green">$</span> cat ./skills.json</p>
-      <h2 class="reveal">Stack &amp; <span class="grad">Workflow</span></h2>
-      <p class="sec-sub reveal" style="margin-top:8px" data-i18n="sec_skills_sub">Senjata utama untuk mengubah ide menjadi aplikasi production.</p>
-      <div class="skills-grid">
-        <pre class="code-block mono reveal"><code><span class="c-purple">final</span> dev = <span class="c-blue">Developer</span>(
-  flutter: <span class="c-green">true</span>, <span class="c-dim">// cross-platform</span>
-  state: [<span class="c-yellow">"GetX"</span>],
-  arch: [<span class="c-yellow">"Clean"</span>, <span class="c-yellow">"MVVM"</span>, <span class="c-yellow">"MVC"</span>],
-  backend: [<span class="c-yellow">"Firebase"</span>, <span class="c-yellow">"REST"</span>],
-  maps: <span class="c-yellow">"google_maps_realtime"</span>,
-  extras: [<span class="c-yellow">"FCM"</span>, <span class="c-yellow">"Crashlytics"</span>, <span class="c-yellow">"AdMob"</span>],
-);</code></pre>
-        <div class="skill-cards">
-          <div class="skill reveal"><strong>Flutter</strong><span data-i18n="sk1">Aplikasi cross-platform</span></div>
-          <div class="skill reveal"><strong>GetX</strong><span data-i18n="sk2">Manajemen state</span></div>
-          <div class="skill reveal"><strong>Clean / MVVM</strong><span data-i18n="sk3">Arsitektur</span></div>
-          <div class="skill reveal"><strong>Firebase</strong><span>Firestore · Auth · Crashlytics</span></div>
-          <div class="skill reveal"><strong>Maps + FCM</strong><span data-i18n="sk5">Tracking realtime &amp; push</span></div>
-          <div class="skill reveal"><strong>Figma → Code</strong><span data-i18n="sk6">UI pixel-perfect</span></div>
-          <div class="skill reveal"><strong>REST API</strong><span data-i18n="sk7">Integrasi</span></div>
-          <div class="skill reveal"><strong>Git</strong><span>GitHub · GitLab</span></div>
-        </div>
+    <section id="about" class="split">
+      <h2><b>04</b> <span data-en="About me">Tentang saya</span></h2>
+      <div id="skills">
+        <p data-en="I started in Android development with Kotlin before moving to Flutter to build for both Android and iOS. Before AGROS, I worked on Android apps at Onklas Prima Indonesia and Senyum Sejahtera Indonesia.">Saya mulai dari pengembangan Android dengan Kotlin, lalu beralih ke Flutter agar bisa membangun aplikasi Android dan iOS. Sebelum di AGROS, saya mengerjakan aplikasi Android di Onklas Prima Indonesia dan Senyum Sejahtera Indonesia.</p>
+        <p data-en="I can help your team turn Figma designs into Flutter screens, connect REST APIs, set up Firebase notifications and prepare a release. For existing apps, I use Crashlytics to investigate crashes.">Saya bisa membantu tim kamu menerapkan desain Figma di Flutter, menghubungkan REST API, menyiapkan notifikasi Firebase, dan mengurus rilis. Untuk aplikasi yang sudah berjalan, saya menggunakan Crashlytics untuk menelusuri penyebab crash.</p>
       </div>
-
-      <div class="about mono reveal" id="about" data-i18n="about">
-        <span class="c-green">➜</span> <span class="c-dim">~</span> whoami --long <br />
-        <span class="c-dim">></span> Saya developer production, bukan developer demo. Setiap aplikasi di halaman ini
-        <span class="c-green">live, dipakai pengguna nyata</span>, dan lolos kurasi
-        <span class="c-yellow">Play Store / App Store</span>. Spesialisasi saya: mengubah desain Figma jadi kode
-        Flutter yang bersih, mengintegrasikan Firebase, FCM, Crashlytics, dan Maps realtime —
-        lalu mengantarnya sampai rilis.
-      </div>
+      <ol class="timeline">
+        <li><time data-en="Since Sep 2021">Sejak Sep 2021</time><strong>PT Antar Global Prospero</strong> Mobile Developer</li>
+        <li><time data-en="Apr to Aug 2021">Apr hingga Agu 2021</time><strong>PT Onklas Prima Indonesia</strong> Android Developer</li>
+        <li><time data-en="Aug 2020 to Mar 2021">Agu 2020 hingga Mar 2021</time><strong>PT Senyum Sejahtera Indonesia</strong> Android Developer</li>
+        <li><time data-en="Jun to Nov 2019">Jun hingga Nov 2019</time><strong>PT Innovacia Global Solusi</strong> Junior Fullstack Developer</li>
+      </ol>
     </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="container section" id="contact">
-      <p class="mono sec-tag reveal"><span class="c-green">$</span> ./hire-me --contact</p>
-      <h2 class="reveal">Let's <span class="grad">Collaborate</span></h2>
-      <p class="sec-sub reveal" data-i18n="sec_contact_sub">Punya ide aplikasi, butuh developer Flutter, atau mau lisensi produk digital saya? Respons cepat via email / WA — mari diskusi.</p>
-      <div class="contact-grid">
-        <a class="contact-card reveal" href="mailto:yusufefendi.dev@gmail.com">
-          <span class="mono c-dim">email</span>
-          <strong>yusufefendi.dev@gmail.com</strong>
-          <span class="mono c-green copy" data-copy="yusufefendi.dev@gmail.com">click to copy ⧉</span>
-        </a>
-        <a class="contact-card reveal" href="https://wa.me/6285706547341" target="_blank" rel="noopener">
-          <span class="mono c-dim">phone / wa</span>
-          <strong>+62 857-0654-7341</strong>
-          <span class="mono c-green">chat →</span>
-        </a>
-        <a class="contact-card reveal" href="https://id.linkedin.com/in/yusuf-efendi-7949681b7" target="_blank" rel="noopener">
-          <span class="mono c-dim">linkedin</span>
-          <strong>Muhammad Yusuf Efendi</strong>
-          <span class="mono c-green">connect →</span>
-        </a>
+    <section id="contact">
+      <h2><b>05</b> <span data-en="Get in touch">Hubungi saya</span></h2>
+      <p data-en="I’m open to freelance projects and full-time roles with teams in Indonesia and abroad. Tell me about your app or the role you’re hiring for.">Saya terbuka untuk proyek lepas dan posisi penuh waktu bersama tim di Indonesia maupun luar negeri. Ceritakan aplikasi yang ingin kamu bangun atau posisi yang sedang kamu cari.</p>
+      <div class="links">
+        <a href="mailto:yusufefendi.dev@gmail.com">yusufefendi.dev@gmail.com</a>
+        <a href="https://wa.me/6285706547341">WhatsApp</a>
+        <a href="https://id.linkedin.com/in/yusuf-efendi-7949681b7">LinkedIn</a>
       </div>
     </section>
   </main>
-
-  <footer class="footer mono">
-    <div class="container foot-inner">
-      <span><span class="c-green">©</span> <span id="year">2026</span> yusufspace.my.id — muhammad yusuf efendi</span>
-      <a class="c-green" href="CV-Muhammad-Yusuf-Efendi.pdf" download>↓ resume.pdf</a>
-      <span class="c-dim">flutter · getx · firebase — shipped to production</span>
-    </div>
-  </footer>
-
-  <div class="toast mono" id="toast">copied ✓</div>
-  <script src="script.js"></script>
 </body>
 </html>
